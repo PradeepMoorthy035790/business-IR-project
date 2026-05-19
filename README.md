@@ -2,7 +2,7 @@
 
 **Developed by:** Pradeep Moorthy  
 **Course:** CAP 6776 - Information Retrieval  
-**Institution:** University of Florida  
+**Institution:** Florida Atlantic University
 **Date:** April 2026  
 **GitHub:** [business-IR-project](https://github.com/PradeepMoorthy035790/business-IR-project)
 
